@@ -1,0 +1,7 @@
+# go-http-kit (tundra-simo) local ignores
+dist/
+.env.local
+.direnv/
+.vscode/
+bin/
+*.test
